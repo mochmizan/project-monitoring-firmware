@@ -1,0 +1,38 @@
+# IDEs and Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS files
+.DS_Store
+Thumbs.db
+*.ini
+
+# PlatformIO
+.pio/
+.pioenvs/
+.piolibdeps/
+.clang_complete
+.gcc-flags.json
+
+# ESP-IDF
+sdkconfig.old
+build/
+latex/
+html/
+
+# Arduino
+applet/
+*.elf
+*.hex
+
+# Environment / Secrets
+.env
+private.h
+secrets.h
+
+# Compiled Object files
+*.o
+*.obj
+*.d
