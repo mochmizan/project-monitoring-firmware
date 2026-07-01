@@ -36,3 +36,8 @@ secrets.h
 *.o
 *.obj
 *.d
+
+# Agent customization and design specs
+.agents/
+*-design.md
+
